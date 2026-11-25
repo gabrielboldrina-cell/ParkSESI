@@ -30,7 +30,7 @@ function deletar_usuario(id_usuario){ ;
                     icon: 'error',
                     title: 'Erro',
                     text: 'Ocorreu um erro ao deletar o usuario'
-
+                    
                 });
             }
         }
