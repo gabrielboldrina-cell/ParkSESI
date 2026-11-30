@@ -7,15 +7,11 @@
         <div class="col-6 row">
             <div class="mb-3 col-6">
                 <label for="nome" class="form-label">Nome</label>
-                <input type="text" value="{{ $usuario['nome'] }}" class="form-control form-control-sm" id="nome">
+                <input type="text" value="{{ $usuario->nome }}" class="form-control form-control-sm" id="nome">
             </div>
             <div class="mb-3 col-6">
                 <label for="email" class="form-label">Email</label>
                 <input type="text" value="{{ $usuario['email'] }}" class="form-control form-control-sm" id="email">
-            </div>
-            <div class="mb-3 col-6">
-                <label for="senha" class="form-label">Senha</label>
-                <input type="text" value="{{ $usuario['senha'] }}" class="form-control form-control-sm" id="senha">
             </div>
             <div class="mb-3 col-6">
                 <label for="tipo" class="form-label">Tipo</label>

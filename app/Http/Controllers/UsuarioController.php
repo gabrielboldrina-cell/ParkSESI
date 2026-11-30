@@ -187,4 +187,11 @@ class UsuarioController extends Controller
         )->get()->all();
         return view('tabela_teste')->with('dados', $dados);
     }
+
+    public function editar_usuario(Request $request,$id)
+    {
+        $usuario = Usuario::find($id);
+        $usuarios = Usuario::all();
+        return view('editar_usuario')->with('usuarios', $usuarios)->with('usuario', $usuario);
+    }
 }
