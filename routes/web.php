@@ -21,7 +21,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get('/CadastroColaborador', [ColaboradorController::class, 'CadastroController'])->middleware(AdminLogadoMiddleware::class)->name('CadastroColaborador');
-Route::get('/CadastroUsuario', [CadastroUsuarioController::class, 'CadastroController'])->name('CadastroUsuario');
+Route::get('/CadastroUsuario', [CadastroUsuarioController::class, 'CadastroController'])->name('CadastroUsuario')->middleware(AdminLogadoMiddleware::class);
 Route::get('/Index', [IndexController::class, 'Index'])->middleware(LogadoMiddleware::class)->name('Index');
 Route::get('/dashboard', [DashboardController::class, 'tabela_html'])->middleware(AdminLogadoMiddleware::class)->name('dashboard');
 Route::get('/PainelGeral', [PainelGeralController::class, 'PainelGeral'])->middleware(AdminLogadoMiddleware::class)->name('PainelGeral');
@@ -29,11 +29,12 @@ Route::get('/CadastroVeiculo', [CadastroVeiculoController::class, 'CadastroVeicu
 Route::get('/Home', [HomeController::class, 'Home'])->name('Home')->middleware(AdminLogadoMiddleware::class);
 Route::get('/Recuperar_senha', [Recuperar_senhaController::class, 'Recuperar_senha'])->name('Recuperar_senha');
 Route::get('config', [configController::class, 'configuracoes'])->name('config');
+Route::get('/sem_acesso', [sem_acesso_testeController::class, 'sem_acesso_teste'])->name('sem_acesso_teste');
 
 //testes 
 Route::get('/Login', [loginController::class, 'Login'])->name('Login');
 Route::get('/Hometeste', [HomeController::class, 'home_teste'])->middleware(LogadoMiddleware::class)->name('Hometeste');
-Route::get('/sem_acesso_teste', [sem_acesso_testeController::class, 'sem_acesso_teste'])->name('sem_acesso_teste');
+
 Route::get('/painel_teste', [AdminController::class, 'PainelGeral'])->middleware(AdminLogadoMiddleware::class)->name('PainelGeral');
 Route::get('/cadastrar_usuario',[CadastroUsuarioController::class, 'cadastrar_usuario'])->middleware(AdminLogadoMiddleware::class)->name('cadastrar_usuario');
 Route::get('/tabela_html',[UsuarioController::class,'tabela_html']);

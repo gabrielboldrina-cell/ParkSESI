@@ -1,4 +1,4 @@
-@extends('layouts.principal')
+@extends('layouts.login')
 @section('title', 'Login de Usuario')
 
 
