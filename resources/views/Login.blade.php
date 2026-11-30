@@ -1,10 +1,11 @@
-@extends('layouts.login')
+@extends('layouts.principal')
 @section('title', 'Login de Usuario')
 
 
 @section('content')
 
 @vite ('resources/js/login.js')
+@vite ('resources/css/login.css')
 
     
 <div class="container fg-black">
@@ -27,7 +28,4 @@
 
             </div>
         </div>
-
-
-
-    </div>
+</div>

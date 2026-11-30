@@ -1,0 +1,148 @@
+
+/* Fundo da página */
+body:has(.container > .row > .col-6 > #entrar) {
+    background-color: #f1f1f1 !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container do login */
+.container:has(> .row > .col-6 > #entrar) {
+    width: 100%;
+    max-width: 640px;
+    padding: 0;
+    margin: 0 auto;
+}
+
+/* Card principal */
+.container:has(> .row > .col-6 > #entrar) .col-6 {
+    width: 100%;
+    max-width: 640px;
+    flex: 0 0 100%;
+
+    background-color: #921414 !important;
+    border: none !important;
+    border-radius: 20px !important;
+
+    padding: 35px 42px !important;
+    margin-top: 0 !important;
+
+    min-height: 430px;
+    box-shadow: none !important;
+}
+
+/* Título */
+.container:has(> .row > .col-6 > #entrar) h3 {
+    text-align: left !important;
+    color: #ffffff !important;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 5px !important;
+    margin-bottom: 38px !important;
+}
+
+.container:has(> .row > .col-6 > #entrar) h3::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Labels */
+.container:has(> .row > .col-6 > #entrar) .form-label {
+    color: #f5dada !important;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* Campos */
+.container:has(> .row > .col-6 > #entrar) .form-control {
+    height: 49px;
+    border-radius: 11px;
+    border: 1px solid #b34b4b;
+    background-color: #a02a2a;
+    color: white;
+    font-size: 14px;
+    padding: 10px 15px 10px 42px;
+    box-shadow: none;
+}
+
+/* Campo em foco */
+.container:has(> .row > .col-6 > #entrar) .form-control:focus {
+    background-color: #a02a2a;
+    border-color: #ffffff;
+    color: white;
+    box-shadow: 0 0 0 2px rgba(255,255,255,0.12);
+}
+
+/* Texto auxiliar do email */
+.container:has(> .row > .col-6 > #entrar) #emailHelp {
+    display: none;
+}
+
+/* Ícones e textos dos campos */
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#email),
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#senha) {
+    position: relative;
+}
+
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#email)::after {
+    content: "♙  Digite seu usuário";
+    position: absolute;
+    left: 15px;
+    top: 39px;
+    color: #e9caca;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#senha)::after {
+    content: "▣  Digite sua senha";
+    position: absolute;
+    left: 15px;
+    top: 39px;
+    color: #e9caca;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+/* Esconder textos sobrepostos ao digitar */
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#email:focus)::after,
+.container:has(> .row > .col-6 > #entrar) .mb-3:has(#senha:focus)::after {
+    display: none;
+}
+
+/* Botão entrar */
+.container:has(> .row > .col-6 > #entrar) #entrar {
+    width: 100%;
+    height: 49px;
+    background-color: #ffffff !important;
+    color: #941414 !important;
+    border: none !important;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 0;
+    transition: 0.2s;
+}
+
+/* Hover do botão */
+.container:has(> .row > .col-6 > #entrar) #entrar:hover {
+    background-color: #eeeeee !important;
+    transform: translateY(-1px);
+}
+
+/* Esqueci minha senha */
+.container:has(> .row > .col-6 > #entrar) .col-6::after {
+    content: "Esqueci minha senha";
+    display: block;
+    color: #f5dada;
+    font-size: 13px;
+    text-decoration: underline;
+    margin-top: 28px;
+    cursor: pointer;
+}
