@@ -1,6 +1,8 @@
 @extends('layouts.principal')
 @section('title', 'Tabela Testes')
+
 @vite('resources/js/cadastroUsuario.js')
+@vite('resources/js/tabela.js')
 
 @section('content')
 
@@ -9,7 +11,7 @@
 
     <table class="table table-striped" data-bs-theme="dark">
         <thead>
-            <tr>
+            <tr>    
                 <th scope="col">Nome</th>
                 <th scope="col">Email</th>
                 <th scope="col">Tipo</th>

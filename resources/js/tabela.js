@@ -19,7 +19,7 @@ function deletar_usuario(id_usuario){ ;
         success: function (response) {
             if(response.erro == 'n'){
                 Swal.fire({
-                    icon: 'sucess',
+                    icon: 'success',
                     title: 'Sucesso',
                     text: 'Usuario deletado com sucesso'
                  }).then(()=> {
@@ -37,3 +37,4 @@ function deletar_usuario(id_usuario){ ;
     });
 }
 
+window.deletar_usuario = deletar_usuario;
