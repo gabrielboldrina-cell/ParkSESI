@@ -78,13 +78,13 @@ class UsuarioController extends Controller
             'email' => 'required|string|email|max:255|',
             'senha' => 'required|string|',
             'tipo' => 'required|string',
-            'usuario_id_cadastrar' => 'requeired|string',
+            
             'imagem' => 'nullable|image|max:10000000000',
     
         ]);
 
         try {
-            $usuario = Usuario::find($request->id_usuario);
+            $usuario = Usuario::find($request->id);
             if(!$usuario){
                 return response()->json(['message' => 'Usuario não encontrado', 'erro' => 's', 200]);
             }

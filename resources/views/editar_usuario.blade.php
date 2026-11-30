@@ -1,7 +1,9 @@
 @extends('layouts.principal')
 @section('title', 'editar Usuario')
 
+@vite('resources/js/editar_usuario.js')
 @section('content')
+
  <h3 class="text-center">Cadastro de Usuario</h3>
     <div class="row mt-3 justify-content-center d-flex">
         <div class="col-6 row">
@@ -34,7 +36,7 @@
                 <label for="formFile" class="form-label">Default file input example</label>
                 <input class="form-control" type="file" id="imagem">
             </div>
-            <button type="button" id="cadastrar" class="btn btn-primary btn-sm mt-2">Cadastrar </button>
+            <button type="button" id="cadastrar" class="btn btn-primary btn-sm mt-2">Alterar</button>
         </div>
         <input type="hidden" id="id_usuario" name="id_usuario" value="{{ $usuario['id'] }}">
         <img src="{{ Storage::url($usuario ['imagem']) }}" alt="Imagem do Usuario" style="max-width: 250px; max-height: 250px;">

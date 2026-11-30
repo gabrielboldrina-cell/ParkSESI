@@ -32,14 +32,14 @@ $(document).ready(function(){
         formData.append("email", $("#email").val());
         formData.append("senha", $("#senha").val());
         formData.append("tipo", $("#tipo").val());
-        formData.append("usuario_id_cadastrar", $("#usuario_id").val());
+        formData.append("id", $("#id_usuario").val());
         formData.append("usuario_id", usuario_id);
         formData.append("token", token); 
         
 
         $.ajax({
-            type: "POST",
-            url: "../api/usuario_cadastro",
+            type: "PUT",
+            url: "../api/alterar_usuario",
             data: formData,
             processData: false,
             contentType: false,
@@ -49,13 +49,15 @@ $(document).ready(function(){
                     Swal.fire({
                         icon: 'success',
                         title: 'Deu Bom',
-                        text: 'Usuario cadastro com sucesso!'
-                    })
+                        text: 'Usuario alterado com sucesso!'
+                    }).then(() => {
+                        window.location.reload();
+                    });
                 }else{
                     Swal.fire({
                         icon: 'error',
                         title: 'Erro',
-                        text: 'Ocorreu um erro ao cadastro o usuario.'
+                        text: 'Ocorreu um erro ao alterar o usuario.'
 
                     });                  
                 }               

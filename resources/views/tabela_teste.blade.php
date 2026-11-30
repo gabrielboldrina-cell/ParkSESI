@@ -55,7 +55,7 @@
                             <td>{{ $d['tipo'] }}</td>
                             
                         </p>
-                        <a href="#" class="btn btn-primary theme-primary">Editar</a>
+                        <a href="{{ route('editar_usuario',['id' => $d['id']]) }}" class="btn btn-primary theme-primary">Editar</a>
                         <a onclick="deletar_usuario({{ $d['id'] }})" class="btn btn-danger theme-primary">Excluir</a>
                     </div>
                 </section>

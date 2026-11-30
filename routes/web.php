@@ -30,7 +30,7 @@ Route::get('/Home', [HomeController::class, 'Home'])->name('Home')->middleware(A
 Route::get('/Recuperar_senha', [Recuperar_senhaController::class, 'Recuperar_senha'])->name('Recuperar_senha');
 Route::get('config', [configController::class, 'configuracoes'])->name('config');
 Route::get('/sem_acesso', [sem_acesso_testeController::class, 'sem_acesso_teste'])->name('sem_acesso_teste');
-Route::get('/editar_usuario/{id}', [UsuarioController::class, 'editar_usuario'])->middleware(AdminLogadoMiddleware::class);
+Route::get('/editar_usuario/{id}', [UsuarioController::class, 'editar_usuario'])->middleware(AdminLogadoMiddleware::class)->name('editar_usuario');
 
 //testes 
 Route::get('/Login', [loginController::class, 'Login'])->name('Login');
