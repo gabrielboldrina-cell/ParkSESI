@@ -16,6 +16,7 @@ export default defineConfig({
                  'resources/css/footer.css',
                  'resources/js/tabela.js',
                  'resources/css/login.css',
+                 'resources/js/editar_usuario.js',
                  
                 ],
             refresh: true,

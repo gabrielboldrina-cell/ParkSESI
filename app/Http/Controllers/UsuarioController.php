@@ -79,22 +79,29 @@ class UsuarioController extends Controller
             'senha' => 'required|string|',
             'tipo' => 'required|string',
             'usuario_id_cadastrar' => 'requeired|string',
+            'imagem' => 'nullable|image|max:10000000000',
+    
         ]);
 
         try {
-
-            $usuario = Usuario::find($request->id);
-
-            if ($usuario->email != $request->cpf) {
-                $usuario_email_igual = Usuario::where('email', $request->email)->first();
-                if ($usuario_email_igual) {
-                    return response()->json(['message' => 'Email já cadastrado!', 'erro' => 's'], 200);
+            $usuario = Usuario::find($request->id_usuario);
+            if(!$usuario){
+                return response()->json(['message' => 'Usuario não encontrado', 'erro' => 's', 200]);
+            }
+            if ($request->hasfile('imagem')){
+                if($usuario->imagem != null){
+                    Storage::disk('public')->delete($usuario->imagem);
                 }
+                $imagem = $request->file('imagem');
+                $caminho = $imagem->store('imagens', 'public');
+                $usuario->imagem = $caminho;
+            
             }
             $usuario->nome = $request->nome;
             $usuario->email = $request->email;
             $usuario->senha = Hash::make($request->senha);
             $usuario->tipo = $request->tipo;
+
 
 
             $usuario->save();
@@ -189,9 +196,13 @@ class UsuarioController extends Controller
     }
 
     public function editar_usuario(Request $request,$id)
-    {
+    {   
         $usuario = Usuario::find($id);
-        $usuarios = Usuario::all();
-        return view('editar_usuario')->with('usuarios', $usuarios)->with('usuario', $usuario);
+        if($usuario){
+            $usuarios = Usuario::all();
+            return view('editar_usuario')->with('usuarios', $usuarios)
+            ->with('usuario', $usuario);
+        }
+        return redirect()->route('tabela_teste');
     }
 }

@@ -34,11 +34,10 @@
                 <label for="formFile" class="form-label">Default file input example</label>
                 <input class="form-control" type="file" id="imagem">
             </div>
+            <button type="button" id="cadastrar" class="btn btn-primary btn-sm mt-2">Cadastrar </button>
         </div>
-    </div>
-
-    <button type="button" id="cadastrar" class="btn btn-primary btn-sm mt-2">Cadastrar </button>
-    </div>
+        <input type="hidden" id="id_usuario" name="id_usuario" value="{{ $usuario['id'] }}">
+        <img src="{{ Storage::url($usuario ['imagem']) }}" alt="Imagem do Usuario" style="max-width: 250px; max-height: 250px;">
     </div>
 
 @endsection
