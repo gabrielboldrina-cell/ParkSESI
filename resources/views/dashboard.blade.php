@@ -16,7 +16,6 @@
                 <th scope="col">marca</th>
                 <th scope="col">cor</th>
                 <th scope="col">Situação</th>
-                <th scope="col">imagem</th>
 
             </tr>
         </thead>
@@ -30,10 +29,6 @@
                 <td>{{$d['marca']}}</td>
                 <td>{{$d['cor']}}</td>
                 <td>{{$d['situacao']}}</td> 
-                @if(isset($d['imagem'])
-                <img src="{{ Storage::url($d ['imagem']) }}"
-                alt="imagem" sytle="max-width: 100px; max-height: 100px;">  
-                @endif
                
             </tr>
             @endforeach

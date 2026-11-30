@@ -15,6 +15,7 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js" integrity="sha512-3j3VU6WC5rPQB4Ld1jnLV7Kd5xr+cq9avvhwqzbH/taCRNURoeEpoPBK9pDyeukwSxwRPJ8fDgvYXd6SkaZ2TA==
          " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+         <link rel="icon" type="image/png" href="{{ asset('Sesi-SP.jpg') }}">
     <title>@yield('title')</title>
     @vite('resources/css/footer.css')
 </head>
@@ -36,9 +37,6 @@
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="{{ route('Index') }}">Home</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Link</a>
-                    </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">Administração</a>
@@ -51,9 +49,6 @@
                             </li>
                             <li><a class="dropdown-item" href="{{ route('config') }}">Configurações</a></li>
                         </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
                     </li>
                 </ul>
             </div>

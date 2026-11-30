@@ -14,6 +14,8 @@
                 <th scope="col">Email</th>
                 <th scope="col">Tipo</th>
                 <th scope="col">Imagem</th>
+                <th scope="col">Ações</th>
+
             </tr>
         </thead>
         <tbody>
@@ -28,6 +30,11 @@
                                 sytle="max-width: 50px; max-height: 50px;">
                         @endif
                     </td>
+                    <td>
+                        <a href="#" class="btn btn-primary theme-primary">Editar</a>
+                        <a onclick="deletar_usuario({{ $d['id'] }})" class="btn btn-danger theme-primary">Excluir</a>
+                    </td>
+                    
                 </tr>
             @endforeach
 
@@ -44,13 +51,17 @@
                             <td>{{ $d['nome'] }}</td>
                             <td>{{ $d['email'] }}</td>
                             <td>{{ $d['tipo'] }}</td>
+                            
                         </p>
-                        <a href="#" class="btn-solid theme-primary">Editar</a>
+                        <a href="#" class="btn btn-primary theme-primary">Editar</a>
+                        <a onclick="deletar_usuario({{ $d['id'] }})" class="btn btn-danger theme-primary">Excluir</a>
                     </div>
                 </section>
             </div>
         @endforeach
     </div>
+
+    
 
 
 @endsection
