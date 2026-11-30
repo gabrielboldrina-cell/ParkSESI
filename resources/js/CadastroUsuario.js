@@ -47,7 +47,7 @@ $(document).ready(function(){
                 console.log(response);
                 if(response.erro == 'n'){
                     Swal.fire({
-                        icon: 'success ',
+                        icon: 'success',
                         title: 'Deu Bom',
                         text: 'Usuario cadastro com sucesso!'
                     })

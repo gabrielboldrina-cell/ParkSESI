@@ -9,7 +9,7 @@
 
     <h2 class='text-center'> tabela </h2>
 
-    <table class="table table-striped" data-bs-theme="dark">
+    <table class="table table-striped rounded-3 border overflow-hidden" data-bs-theme="dark" >
         <thead>
             <tr>    
                 <th scope="col">Nome</th>
@@ -42,7 +42,7 @@
 
         </tbody>
     </table>
-    <div class="row mt-3 justify-content-center d-flex">
+    <div class="row mt-3 justify-content-center d-flex rounded" data-bs-theme="dark">
         @foreach ($dados as $d)
             <div class="col-3 mb-3">
                 <section class="card" style="max-width: 320px">
