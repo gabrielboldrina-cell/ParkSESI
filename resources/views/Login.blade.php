@@ -5,6 +5,7 @@
 @section('content')
 
 @vite ('resources/js/login.js')
+
 @vite ('resources/css/login.css')
 
     

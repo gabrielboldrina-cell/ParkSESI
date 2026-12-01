@@ -205,4 +205,5 @@ class UsuarioController extends Controller
         }
         return redirect()->route('tabela_teste');
     }
+
 }
