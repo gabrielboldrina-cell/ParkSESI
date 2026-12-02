@@ -1,8 +1,8 @@
 $(document).ready(function(){
 
     $("#salvarCadastrar").click(function(){
-        if($("#email").val() == ""|| $("#nome").val() == "" || $("#departamento").val() == ""||
-         $("#telefone").val() == ""|| $("#situacao").val() == ""|| $("#nif").val() == ""
+        if($("#nome").val() == ""|| $("#nif").val() == "" || $("#email").val() == ""||
+         $("#telefone").val() == ""|| $("#departamento").val() == ""|| $("#situacao").val() == ""
           || $("#saida_almoço").val() == "" || $("#volta_almoço").val() == ""){
             Swal.fire({
                 icon: 'error',

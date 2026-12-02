@@ -15,27 +15,30 @@
                     <p class="mb-4 opacity-75">Preencha os dados abaixo para cadastrar um novo colaborador.</p>
                         <div class="row g-3">
                             <div class="col-12 col-md-6">
+                                <label for="nome" class="form-label fw-semibold small">Nome completo</label>
+                                <input type="text" class="form-control form-control-lg rounded-4"
+                                       id="nome" name="nome" placeholder="Digite o nome completo">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="nif" class="form-label fw-semibold small">NIF</label>
+                                <input type="text" class="form-control form-control-lg rounded-4"
+                                       id="nif" name="nif" placeholder="Digite o NIF do colaborador">
+                            </div>
+                            <div class="col-12 col-md-6">
                                 <label for="email" class="form-label fw-semibold small">Email</label>
                                 <input type="email" class="form-control form-control-lg rounded-4"
                                        id="email" name="email" placeholder="nome@exemplo.com">
                             </div>
-
                             <div class="col-12 col-md-6">
-                                <label for="nome" class="form-label fw-semibold small">Nome completo</label>
-                                <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="nome" name="nome" placeholder="Digite o nome completo">
+                                <label for="telefone" class="form-label fw-semibold small">Telefone</label>
+                                <input type="tel" class="form-control form-control-lg rounded-4"
+                                       id="telefone" name="telefone" placeholder="(15) 12345-7890">
                             </div>
 
                             <div class="col-12 col-md-6">
                                 <label for="departamento" class="form-label fw-semibold small">Departamento</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
                                        id="departamento" name="departamento" placeholder="Ex.: RH">
-                            </div>
-
-                            <div class="col-12 col-md-6">
-                                <label for="telefone" class="form-label fw-semibold small">Telefone</label>
-                                <input type="tel" class="form-control form-control-lg rounded-4"
-                                       id="telefone" name="telefone" placeholder="(15) 12345-7890">
                             </div>
 
                             <div class="col-12 col-md-6">
@@ -46,11 +49,7 @@
                                 </select>
                             </div>
 
-                            <div class="col-12 col-md-6">
-                                <label for="nif" class="form-label fw-semibold small">NIF</label>
-                                <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="nif" name="nif" placeholder="Digite o NIF do colaborador">
-                            </div>
+                            
                             <div class="col-12 col-md-6">
                                 <label for="saida_almoço" class="form-label fw-semibold small">Saida Almoço</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
