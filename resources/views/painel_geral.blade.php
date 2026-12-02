@@ -8,158 +8,47 @@
         <small>Análise de dados, fluxo de veículos e relatórios de portaria</small>
     </div>
 
+    <table class="table table-striped rounded-3 border overflow-hidden" data-bs-theme="dark" >
+        <thead>
+            <tr>    
+                <th scope="col">Nome</th>
+                <th scope="col">NIF</th>
+                <th scope="col">Email</th>
+                <th scope="col">Telefone</th>
+                <th scope="col">departamento</th>
+                <th scope="col">situacao</th>
+                <th scope="col">saida_almoco</th>
+                <th scope="col">volta_almoco</th>
 
-    <div class="card shadow-sm rounded-4 mb-4">
-        <div class="card-body p-4">
-            <h5 class="fw-bold mb-3">Movimentação por colaborador</h5>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach ($colaborador as $c)
+                <tr>
+                    <td>{{ $c['nome'] }}</td>
+                    <td>{{ $c['nif'] }}</td>
+                    <td>{{ $c['email'] }}</td>
+                    <td>{{ $c['telefone'] }}</td>
+                    <td>{{ $c['departamento'] }}</td>
+                    <td>{{ $c['situacao'] }}</td>
+                    <td>{{ $c['saida_almoco'] }}</td>
+                    <td>{{ $c['volta_almoco'] }}</td>
 
-            <div class="row g-3 align-items-center mb-3">
-                <div class="col-12 col-md-5">
-                    <input type="search" class="form-control rounded-3"
-                           placeholder="Pesquisar colaborador ou placa..." aria-label="Pesquisar">
-                </div>
+                    <td>
+                        <a href="#" class="btn btn-primary theme-primary">Editar</a>
+                        <a onclick="deletar_colaborador({{ $c['id'] }})" class="btn btn-danger theme-primary">Excluir</a>
+                    </td>
+                    
+                </tr>
+            @endforeach
 
-            
-                <div class="col-12 col-md-7 d-flex flex-wrap justify-content-md-end gap-2">
-                    <button type="button" class="btn btn-danger btn-sm rounded-pill px-3">Todos</button>
-                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3">Docentes</button>
-                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3">Administrativo</button>
-                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3">Terceirizados</button>
-                </div>
-            </div>
+        </tbody>
+    </table>
 
-            <div class="table-responsive">
-                <table class="table table-striped align-middle mb-0">
-                    <thead>
-                        <tr>
-                            <th scope="col" class="small text-uppercase">Colaborador</th>
-                            <th scope="col" class="small text-uppercase">Cargo</th>
-                            <th scope="col" class="small text-uppercase text-center">Entradas</th>
-                            <th scope="col" class="small text-uppercase text-center">Saídas</th>
-                            <th scope="col" class="small text-uppercase text-end">Tempo médio de almoço</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success-subtle text-success small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">VT</span>
-                                <span class="fw-semibold">Vinicius Tardelli</span>
-                            </td>
-                            <td>Professor Senai D.S</td>
-                            <td class="text-center fw-semibold">22</td>
-                            <td class="text-center fw-semibold">22</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 00min</span></td>
-                        </tr>
 
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-secondary-subtle text-secondary small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">D</span>
-                                <span class="fw-semibold">Daniel</span>
-                            </td>
-                            <td>Professor Senai D.S</td>
-                            <td class="text-center fw-semibold">20</td>
-                            <td class="text-center fw-semibold">20</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 15min</span></td>
-                        </tr>
+    
 
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success-subtle text-success small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">F</span>
-                                <span class="fw-semibold">Fabiana</span>
-                            </td>
-                            <td>Coordenação</td>
-                            <td class="text-center fw-semibold">18</td>
-                            <td class="text-center fw-semibold">18</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">55min</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-secondary-subtle text-secondary small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">C</span>
-                                <span class="fw-semibold">Carol</span>
-                            </td>
-                            <td>Diretoria</td>
-                            <td class="text-center fw-semibold">21</td>
-                            <td class="text-center fw-semibold">21</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 05min</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-subtle text-primary small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">F</span>
-                                <span class="fw-semibold">Fernando</span>
-                            </td>
-                            <td>Estudante</td>
-                            <td class="text-center fw-semibold">19</td>
-                            <td class="text-center fw-semibold">19</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 10min</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-subtle text-primary small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">L</span>
-                                <span class="fw-semibold">Lincoln</span>
-                            </td>
-                            <td>Estudante</td>
-                            <td class="text-center fw-semibold">19</td>
-                            <td class="text-center fw-semibold">19</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 00min</span></td>
-                        </tr>
-
-                        <tr>
-                            <td>
-                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary-subtle text-primary small fw-semibold me-2"
-                                      style="width: 32px; height: 32px;">AC</span>
-                                <span class="fw-semibold">Ana Clara</span>
-                            </td>
-                            <td>Estudante</td>
-                            <td class="text-center fw-semibold">25</td>
-                            <td class="text-center fw-semibold">25</td>
-                            <td class="text-end"><span class="badge bg-light text-dark border">1h 20min</span></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <div class="row g-4 mb-5">
 
         
-        <div class="col-12 col-md-6">
-            <div class="card shadow-sm rounded-4 h-100">
-                <div class="card-body p-4">
-                    <h6 class="fw-bold mb-3">Colaboradores</h6>
-                    <div class="d-flex flex-wrap gap-2">
-                       
-                        <a href="{{ route('CadastroColaborador') }}" class="btn btn-success fw-semibold">Adicionar colaborador</a>
-                        <button  href="{{ route('editar_colaborador', ['id' => $colaborador->id]) }}"type="button" class="btn btn-primary fw-semibold">Atualizar dados do colaborador</button>
-                        <button type="button" class="btn btn-danger fw-semibold">Excluir</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-
-        <div class="col-12 col-md-6">
-            <div class="card shadow-sm rounded-4 h-100">
-                <div class="card-body p-4">
-                    <h6 class="fw-bold mb-3">Usuários do sistema</h6>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a href="#" class="btn btn-success fw-semibold">Adicionar usuário</a>
-                        <button type="button" class="btn btn-primary fw-semibold">Atualizar dados</button>
-                        <button type="button" class="btn btn-danger fw-semibold">Excluir</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-    </div>
 
 @endsection
