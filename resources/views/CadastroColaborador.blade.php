@@ -51,14 +51,14 @@
 
                             
                             <div class="col-12 col-md-6">
-                                <label for="saida_almoço" class="form-label fw-semibold small">Saida Almoço</label>
+                                <label for="saida_almoco" class="form-label fw-semibold small">Saida Almoço</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="saida_almoço" name="saida_almoço" placeholder="Digite a hora da saida para almoço">
+                                       id="saida_almoco" name="saida_almoco" placeholder="Digite a hora da saida para almoço">
                             </div>
                             <div class="col-12 col-md-6">
-                                <label for="volta_almoço" class="form-label fw-semibold small">Volta Almoço</label>
+                                <label for="volta_almoco" class="form-label fw-semibold small">Volta Almoço</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="volta_almoço" name="volta_almoço" placeholder="Digite a hora da volta do almoço">
+                                       id="volta_almoco" name="volta_almoco" placeholder="Digite a hora da volta do almoço">
                             </div>
 
                             <div class="col-12 mt-4">
