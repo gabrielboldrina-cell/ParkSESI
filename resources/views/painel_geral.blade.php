@@ -139,7 +139,7 @@
                     <div class="d-flex flex-wrap gap-2">
                        
                         <a href="{{ route('CadastroColaborador') }}" class="btn btn-success fw-semibold">Adicionar colaborador</a>
-                        <button type="button" class="btn btn-primary fw-semibold">Atualizar dados</button>
+                        <button  href="{{ route('editar_colaborador', ['id' => $colaborador->id]) }}"type="button" class="btn btn-primary fw-semibold">Atualizar dados do colaborador</button>
                         <button type="button" class="btn btn-danger fw-semibold">Excluir</button>
                     </div>
                 </div>

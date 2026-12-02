@@ -31,6 +31,7 @@ Route::get('/Recuperar_senha', [Recuperar_senhaController::class, 'Recuperar_sen
 Route::get('config', [configController::class, 'configuracoes'])->name('config');
 Route::get('/sem_acesso', [sem_acesso_testeController::class, 'sem_acesso_teste'])->name('sem_acesso_teste');
 Route::get('/editar_usuario/{id}', [UsuarioController::class, 'editar_usuario'])->middleware(AdminLogadoMiddleware::class)->name('editar_usuario');
+Route::get('/editar_colaborador/{id}', [ColaboradorController::class, 'editar_colaborador'])->middleware(AdminLogadoMiddleware::class)->name('editar_colaborador');
 
 //testes 
 Route::get('/Login', [loginController::class, 'Login'])->name('Login');

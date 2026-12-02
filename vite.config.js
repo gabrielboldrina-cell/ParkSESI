@@ -18,7 +18,7 @@ export default defineConfig({
                  'resources/css/login.css',
                  'resources/js/editar_usuario.js',
                  'resources/js/cadastroColaborador.js',
-                 
+                 'resources/js/editar_colaborador.js'
                 ],
             refresh: true,
             fonts: [
