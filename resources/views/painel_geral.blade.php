@@ -19,6 +19,7 @@
                 <th scope="col">situacao</th>
                 <th scope="col">saida_almoco</th>
                 <th scope="col">volta_almoco</th>
+                <th scope="col">Ações</th>
 
             </tr>
         </thead>
@@ -35,7 +36,7 @@
                     <td>{{ $c['volta_almoco'] }}</td>
 
                     <td>
-                        <a href="{{ route('editar_colaborador', $c['id']) }}" class="btn btn-primary theme-primary">Editar</a>
+                        <a href="{{ route('editar_colaborador', ['id' => $c['id']]) }}" class="btn btn-primary theme-primary">Editar</a>
                         <a onclick="deletar_colaborador({{ $c['id'] }})" class="btn btn-danger theme-primary">Excluir</a>
                     </td>
                     

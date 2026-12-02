@@ -21,17 +21,18 @@ class PainelGeralController extends Controller
         }
         return view('editar_colaborador');
     }
-    public function tabela_teste(Request $request)
+    public function  Painel_Geral (Request $request)
     {
         $colaborador = Colaborador::select(
-            'colaboradores.nome',
-            'colaboradores.nif',
-            'colaboradores.email',
-            'colaboradores.telefone',
-            'colaboradores.departamento',
-            'colaboradores.situacao',
-            'colaboradores.saida_almoco',
-            'colaboradores.volta_almoco'
+            'colaborador.id',
+            'colaborador.nome',
+            'colaborador.nif',
+            'colaborador.email',
+            'colaborador.telefone',
+            'colaborador.departamento',
+            'colaborador.situacao',
+            'colaborador.saida_almoco',
+            'colaborador.volta_almoco'
         )->get()->all();
         return view('painel_geral')->with('colaborador', $colaborador);
     }

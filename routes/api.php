@@ -21,7 +21,7 @@ Route::get('/listar_usuarios_simples', [UsuarioController::class, 'listar_usuari
 //Rotas para o CRUD de colaboradores
 Route::post('/salvar_colaborador', [ColaboradorController::class, 'salvar_colaborador'])->middleware(AdminLogadoMiddleware::class);
 Route::put('/alterar_colaborador', [ColaboradorController::class, 'alterar_colaborador'])->middleware(AdminLogadoMiddleware::class);
-Route::delete('/deletar_colaborador', [ColaboradorController::class, 'deletar_colaborador'])->middleware(AdminLogadoMiddleware::class);
+Route::delete('/deletar_colaborador', [ColaboradorController::class, 'deletar_colaborador'])->middleware(AdminLogadoMiddleware::class)->name('deletar_colaborador');
 Route::get('/listar_colaboradores', [ColaboradorController::class, 'listar_colaboradores'])->middleware(AdminLogadoMiddleware::class)->name('listar_colaboradores');
 Route::get('/listar_colaboradores_simples', [ColaboradorController::class, 'listar_colaboradores_simples'])->middleware(AdminLogadoMiddleware::class)->name('listar_colaboradores_simples');
 

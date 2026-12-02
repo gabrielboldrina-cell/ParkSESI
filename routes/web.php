@@ -24,7 +24,7 @@ Route::get('/CadastroColaborador', [ColaboradorController::class, 'CadastroContr
 Route::get('/CadastroUsuario', [CadastroUsuarioController::class, 'CadastroController'])->name('CadastroUsuario')->middleware(AdminLogadoMiddleware::class);
 Route::get('/Index', [IndexController::class, 'Index'])->middleware(LogadoMiddleware::class)->name('Index');
 Route::get('/dashboard', [DashboardController::class, 'tabela_html'])->middleware(AdminLogadoMiddleware::class)->name('dashboard');
-Route::get('/PainelGeral', [PainelGeralController::class, 'PainelGeral'])->middleware(AdminLogadoMiddleware::class)->name('PainelGeral');
+Route::get('/PainelGeral', [PainelGeralController::class, 'Painel_Geral'])->middleware(AdminLogadoMiddleware::class)->name('PainelGeral');
 Route::get('/CadastroVeiculo', [CadastroVeiculoController::class, 'CadastroVeiculoController'])->middleware(AdminLogadoMiddleware::class)->name('CadastroVeiculo');
 Route::get('/Home', [HomeController::class, 'Home'])->name('Home')->middleware(AdminLogadoMiddleware::class);
 Route::get('/Recuperar_senha', [Recuperar_senhaController::class, 'Recuperar_senha'])->name('Recuperar_senha');
