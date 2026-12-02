@@ -10,13 +10,9 @@
     <div class="container py-5">
         <div class="row justify-content-center">
             <div class="col-12 col-md-10 col-lg-8">
-
                 <div class="bg-parksesi text-white rounded-5 shadow-lg p-4 p-md-5">
                     <h2 class="fw-bold mb-1">Cadastro de colaborador</h2>
                     <p class="mb-4 opacity-75">Preencha os dados abaixo para cadastrar um novo colaborador.</p>
-
-        
-
                         <div class="row g-3">
                             <div class="col-12 col-md-6">
                                 <label for="email" class="form-label fw-semibold small">Email</label>
@@ -27,8 +23,7 @@
                             <div class="col-12 col-md-6">
                                 <label for="nome" class="form-label fw-semibold small">Nome completo</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="nome" name="nome" placeholder="Digite o nome completo"
-                                       oninput="this.value = this.value.replace(/[0-9]/g, '')">
+                                       id="nome" name="nome" placeholder="Digite o nome completo">
                             </div>
 
                             <div class="col-12 col-md-6">
