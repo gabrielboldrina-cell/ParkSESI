@@ -15,7 +15,7 @@
                     <h2 class="fw-bold mb-1">Cadastro de colaborador</h2>
                     <p class="mb-4 opacity-75">Preencha os dados abaixo para cadastrar um novo colaborador.</p>
 
-                    <form method="POST" action="#"> 
+        
 
                         <div class="row g-3">
                             <div class="col-12 col-md-6">
@@ -34,8 +34,7 @@
                             <div class="col-12 col-md-6">
                                 <label for="departamento" class="form-label fw-semibold small">Departamento</label>
                                 <input type="text" class="form-control form-control-lg rounded-4"
-                                       id="departamento" name="departamento" placeholder="Ex.: RH"
-                                       oninput="this.value = this.value.replace(/[0-9]/g, '')">
+                                       id="departamento" name="departamento" placeholder="Ex.: RH">
                             </div>
 
                             <div class="col-12 col-md-6">
@@ -59,10 +58,10 @@
                             </div>
 
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-dark rounded-pill px-4" id="salvarCadastrar"> Cadastrar</button>
+                                <button type="button" class="btn btn-dark rounded-pill px-4" id="salvarCadastrar"> Cadastrar</button>
                             </div>
                         </div>
-                    </form>
+               
                 </div>
 
             </div>
