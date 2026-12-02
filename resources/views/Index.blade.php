@@ -9,7 +9,7 @@
         <small>Portaria Principal</small>
     </div>
 
-    <div class="row g-3 mb-4">
+    <div class="row g-3 mb-4" data-bs-theme="dark">
         <div class="col-12 col-md-4">
             <div class="card shadow-sm rounded-4 h-100">
                 <div class="card-body d-flex align-items-center gap-3">
@@ -48,13 +48,13 @@
     </div>
 
     {{-- 4. BUSCA --}}
-    <div class="row mb-3">
+    <div class="row mb-3" data-bs-theme="dark">
         <div class="col-12 col-md-4">
             <input type="search" class="form-control rounded-3"
                    placeholder="Pesquisar colaborador ou placa..." aria-label="Pesquisar">
         </div>
     </div>
-    <div class="card shadow-sm rounded-4 mb-5">
+    <div class="card shadow-sm rounded-4 mb-5" data-bs-theme="dark">
         <div class="table-responsive">
             <table class="table table-striped align-middle mb-0">
                 <thead>

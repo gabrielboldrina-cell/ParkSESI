@@ -52,7 +52,7 @@
         </div>
 
     </div>
-
+     <input type="hidden" id="id_colaborador" name="id_colaborador" value="{{ $c->id }}">
     <button type="button" id="alterar" class="btn btn-primary btn-sm mt-2">Alterar</button>
 
 </div>

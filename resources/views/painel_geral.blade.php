@@ -2,7 +2,11 @@
 @section('title', 'Painel Geral Administrativo')
 
 @section('content')
-    
+@vite('resources/js/editar_colaborador.js')
+@vite('resources/js/painelgeral.js')
+
+
+
     <div class="mt-4 mb-4">
         <h2 class="fw-bold mb-0">Painel Geral Administrativo</h2>
         <small>Análise de dados, fluxo de veículos e relatórios de portaria</small>

@@ -7,19 +7,22 @@ export default defineConfig({
     plugins: [
         laravel({
             input:['resources/css/app.css',
-                 'resources/js/app.js', 
+                 'resources/js/app.js',
                  'resources/js/login.js',
-                 'resources/js/Index.js',
+                 'resources/js/Index.js'
+                 ,'resources/js/editar_usuario.js',
+                 'resources/js/cadastroColaborador.js',
+                 'resources/js/editar_colaborador.js',
                  'resources/js/cadastroUsuario.js',
+                 'resources/js/painelgeral.js',
+                 'resources/js/tabela.js',
+
                  'resources/css/CadastroUsuario.css',
                  'resources/css/CadastroColaborador.css',
                  'resources/css/footer.css',
-                 'resources/js/tabela.js',
                  'resources/css/login.css',
                  'resources/css/editar_colaborador.css',
-                 'resources/js/editar_usuario.js',
-                 'resources/js/cadastroColaborador.js',
-                 'resources/js/editar_colaborador.js'
+                 
                 ],
             refresh: true,
             fonts: [

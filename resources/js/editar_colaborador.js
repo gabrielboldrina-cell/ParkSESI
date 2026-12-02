@@ -1,6 +1,6 @@
 $(document).ready(function(){
 
- $("#cadastrar").click(function(){
+ $("#alterar").click(function(){
         if($("#nome").val() == ""|| $("#nif").val() == "" || $("#email").val() == ""|| $("#telefone").val() == ""
     || $("#departamento").val() == ""|| $("#situacao").val() == ""|| $("#saida_almoco").val() == "" || $("#volta_almoco").val() == ""){
             Swal.fire({
@@ -16,6 +16,7 @@ $(document).ready(function(){
 
 
         let formData = new FormData();
+        console.log($("#email").val());
 
         formData.append("nome", $("#nome").val());
         formData.append("nif", $("#nif").val());
@@ -25,7 +26,7 @@ $(document).ready(function(){
         formData.append("situacao", $("#situacao").val());
         formData.append("saida_almoco", $("#saida_almoco").val());
         formData.append("volta_almoco", $("#volta_almoco").val());
-        formData.append("id", $("#id_usuario").val());
+        formData.append("id", $("#id_colaborador").val());
         formData.append("usuario_id", usuario_id);
         formData.append("token", token); 
         

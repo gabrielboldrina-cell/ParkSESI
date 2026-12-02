@@ -63,7 +63,7 @@ class ColaboradorController extends Controller
     public function alterar_colaborador(Request $request){
 
         $request->validate([
-        'id' => 'required|integer|exists:colaborador,id',
+        'id' => 'required',
         'nome' => 'required|string|max:255',
         'nif' => 'required|string|',
         'email' => 'required|string|email|max:255|',
@@ -103,11 +103,11 @@ class ColaboradorController extends Controller
     
     public function deletar_colaborador(Request $request){
         $request->validate([
-            'id' => 'required|integer|exists:colaborador,id',
+            'id_colaborador' => 'required|integer|exists:colaborador,id',
         ]);
     
         try {
-            $colaborador = Colaborador::find($request->id);
+            $colaborador = Colaborador::find($request->id_colaborador);
             $colaborador->delete();
     
             return response()->json(['message' => 'Colaborador deletado com sucesso!', 'erro' => 'n'], 200);
