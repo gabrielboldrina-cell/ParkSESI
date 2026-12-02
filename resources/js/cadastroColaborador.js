@@ -14,6 +14,8 @@ $(document).ready(function(){
         let usuario_id = $.cookie('usuario_id');
         let token = $.cookie('token');
 
+        let formData = new FormData();
+
 
         formData.append("email", $("#email").val());
         formData.append("nome", $("#nome").val());
