@@ -14,7 +14,7 @@
             <div class="mb-3 col-6">
                 <label for="email" class="form-label">Email</label>
                 <input type="text" value="{{ $usuario['email'] }}" class="form-control form-control-sm" id="email">
-            </div>
+            </div>a
             <div class="mb-3 col-6">
                 <label for="tipo" class="form-label">Tipo</label>
                 <input type="text" value="{{ $usuario['tipo'] }}"class="form-control form-control-sm" id="tipo">

@@ -16,6 +16,7 @@ export default defineConfig({
                  'resources/css/footer.css',
                  'resources/js/tabela.js',
                  'resources/css/login.css',
+                 'resources/css/editar_colaborador.css',
                  'resources/js/editar_usuario.js',
                  'resources/js/cadastroColaborador.js',
                  'resources/js/editar_colaborador.js'

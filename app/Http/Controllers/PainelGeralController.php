@@ -15,12 +15,17 @@ class PainelGeralController extends Controller
     public function editar_colaborador(Request $request,$id){
         $colaborador = Colaborador::find($id);
         if($colaborador){
-            $colaborador = Colaborador::all();
-            return view('editar_colaborador')->with('colaborador', $colaborador)
-            ->with('colaborador', $colaborador);
+            $colaboradores = Colaborador::all();
+            return view('editar_colaborador')->with('c', $colaborador)
+            ->with('colaboradores', $colaboradores);
         }
-        return view('editar_colaborador');
+        return redirect()->route('editar_colaborador');
     }
+
+
+
+
+    
     public function  Painel_Geral (Request $request)
     {
         $colaborador = Colaborador::select(
