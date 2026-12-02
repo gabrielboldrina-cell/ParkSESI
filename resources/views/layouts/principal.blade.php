@@ -44,6 +44,7 @@
                             <li><a class="dropdown-item" href="{{ route('PainelGeral') }}">Painel Geral</a></li>
                             <li><a class="dropdown-item" href="{{ route('dashboard') }}">Dashboard</a></li>
                             <li><a class="dropdown-item" href="{{ route('tabela_teste') }}">Tabela</a></li>
+                            <li><a class="dropdown-item" href="{{ route('cadastrar_usuario') }}">Cadastrar Usuario</a></li>
                             <li>
                                 <hr class="dropdown-divider">
                             </li>

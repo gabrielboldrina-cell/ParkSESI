@@ -138,7 +138,7 @@
                     <h6 class="fw-bold mb-3">Colaboradores</h6>
                     <div class="d-flex flex-wrap gap-2">
                        
-                        <a href="#" class="btn btn-success fw-semibold">Adicionar colaborador</a>
+                        <a href="{{ route('CadastroColaborador') }}" class="btn btn-success fw-semibold">Adicionar colaborador</a>
                         <button type="button" class="btn btn-primary fw-semibold">Atualizar dados</button>
                         <button type="button" class="btn btn-danger fw-semibold">Excluir</button>
                     </div>

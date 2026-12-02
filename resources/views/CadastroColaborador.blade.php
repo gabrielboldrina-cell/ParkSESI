@@ -4,6 +4,7 @@
 @section('content')
 
 @vite('resources/css/CadastroColaborador.css')
+@vite('resources/js/cadastroColaborador.js')
 
 
     <div class="container py-5">
@@ -58,7 +59,7 @@
                             </div>
 
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-dark rounded-pill px-4">Cadastrar</button>
+                                <button type="submit" class="btn btn-dark rounded-pill px-4" id="salvarCadastrar"> Cadastrar</button>
                             </div>
                         </div>
                     </form>

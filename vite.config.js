@@ -17,6 +17,7 @@ export default defineConfig({
                  'resources/js/tabela.js',
                  'resources/css/login.css',
                  'resources/js/editar_usuario.js',
+                 'resources/js/cadastroColaborador.js',
                  
                 ],
             refresh: true,
