@@ -15,8 +15,8 @@ class ColaboradorController extends Controller
     public function editar_colaborador(Request $request){
         $colaborador = Colaborador::find($request->id);
         if($colaborador){
-            $colaboradores = Colaborador::all();
-            return view('editar_colaborador')->with('colaboradores', $colaboradores)
+            $colaborador = Colaborador::all();
+            return view('editar_colaborador')->with('colaborador', $colaborador)
             ->with('colaborador', $colaborador);
         }
         return view('editar_colaborador');
