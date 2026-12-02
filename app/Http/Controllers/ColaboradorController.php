@@ -12,15 +12,7 @@ class ColaboradorController extends Controller
         return view('CadastroColaborador');
     }
 
-    public function editar_colaborador(Request $request,$id){
-        $colaborador = Colaborador::find($id);
-        if($colaborador){
-            $colaborador = Colaborador::all();
-            return view('editar_colaborador')->with('colaborador', $colaborador)
-            ->with('colaborador', $colaborador);
-        }
-        return view('editar_colaborador');
-    }
+    
 
 
     public function salvar_colaborador(Request $request){

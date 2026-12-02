@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Colaborador;
 
 
 class PainelGeralController extends Controller
@@ -11,6 +12,15 @@ class PainelGeralController extends Controller
         return view('painel_geral');
     }
 
+    public function editar_colaborador(Request $request,$id){
+        $colaborador = Colaborador::find($id);
+        if($colaborador){
+            $colaborador = Colaborador::all();
+            return view('editar_colaborador')->with('colaborador', $colaborador)
+            ->with('colaborador', $colaborador);
+        }
+        return view('editar_colaborador');
+    }
         
 
 }
