@@ -16,13 +16,13 @@ export default defineConfig({
                  'resources/js/cadastroUsuario.js',
                  'resources/js/painelgeral.js',
                  'resources/js/tabela.js',
+                 'resources/js/editar_veiculo.js',
 
                  'resources/css/CadastroUsuario.css',
                  'resources/css/CadastroColaborador.css',
                  'resources/css/footer.css',
                  'resources/css/login.css',
-                 'resources/css/editar_colaborador.css',
-                 
+                 'resources/css/editar_veiculo.css',
                 ],
             refresh: true,
             fonts: [

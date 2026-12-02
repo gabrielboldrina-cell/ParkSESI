@@ -16,7 +16,6 @@ $(document).ready(function(){
 
 
         let formData = new FormData();
-        console.log($("#email").val());
 
         formData.append("nome", $("#nome").val());
         formData.append("nif", $("#nif").val());

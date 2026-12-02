@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Colaborador;
+use App\Models\Veiculo;
 
 
 class PainelGeralController extends Controller
@@ -24,8 +25,6 @@ class PainelGeralController extends Controller
 
 
 
-
-    
     public function  Painel_Geral (Request $request)
     {
         $colaborador = Colaborador::select(
@@ -40,6 +39,16 @@ class PainelGeralController extends Controller
             'colaborador.volta_almoco'
         )->get()->all();
         return view('painel_geral')->with('colaborador', $colaborador);
+    }
+
+    public function editar_veiculo(Request $reuquest, $id){
+        $veiculos = Veiculo::find($id);
+        if($veiculos){
+            $colaboradores = Colaborador::all();
+            return view('editar_veiculo')->with('v', $veiculos)
+            ->with('colaboradores', $colaboradores);
+        }
+        return redirect()->route('editar_veiculo');
     }
         
 
