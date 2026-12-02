@@ -51,6 +51,16 @@
                                 <input type="text" class="form-control form-control-lg rounded-4"
                                        id="nif" name="nif" placeholder="Digite o NIF do colaborador">
                             </div>
+                            <div class="col-12 col-md-6">
+                                <label for="saida_almoço" class="form-label fw-semibold small">Saida Almoço</label>
+                                <input type="text" class="form-control form-control-lg rounded-4"
+                                       id="saida_almoço" name="saida_almoço" placeholder="Digite a hora da saida para almoço">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="volta_almoço" class="form-label fw-semibold small">Volta Almoço</label>
+                                <input type="text" class="form-control form-control-lg rounded-4"
+                                       id="volta_almoço" name="volta_almoço" placeholder="Digite a hora da volta do almoço">
+                            </div>
 
                             <div class="col-12 mt-4">
                                 <button type="button" class="btn btn-dark rounded-pill px-4" id="salvarCadastrar"> Cadastrar</button>

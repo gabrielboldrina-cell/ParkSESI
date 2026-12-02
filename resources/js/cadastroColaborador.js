@@ -2,7 +2,8 @@ $(document).ready(function(){
 
     $("#salvarCadastrar").click(function(){
         if($("#email").val() == ""|| $("#nome").val() == "" || $("#departamento").val() == ""||
-         $("#telefone").val() == ""|| $("#situacao").val() == ""|| $("#nif").val() == ""){
+         $("#telefone").val() == ""|| $("#situacao").val() == ""|| $("#nif").val() == ""
+          || $("#saida_almoço").val() == "" || $("#volta_almoço").val() == ""){
             Swal.fire({
                 icon: 'error',
                 title: 'Erro',
@@ -23,6 +24,8 @@ $(document).ready(function(){
         formData.append("telefone", $("#telefone").val());
         formData.append("situacao", $("#situacao").val());
         formData.append("nif", $("#nif").val());
+        formData.append("saida_almoço", $("#saida_almoço").val());
+        formData.append("volta_almoço", $("#volta_almoço").val());
         formData.append("usuario_id", usuario_id);
         formData.append("token", token); 
         
