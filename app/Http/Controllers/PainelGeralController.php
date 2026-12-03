@@ -41,29 +41,5 @@ class PainelGeralController extends Controller
         return view('painel_geral')->with('colaborador', $colaborador);
     }
 
-    public function editar_veiculo(Request $reuquest, $id){
-        $veiculo = Veiculo::find($id);
-        if($veiculo){
-            $veiculos = Veiculo::all();
-            return view('editar_veiculo')->with('v', $veiculo)
-            ->with('veiculos', $veiculos);
-        }
-        return redirect()->route('editar_veiculo');
-    }
-
-    public function Painel_Geral_Veiculo(Request $request)
-    {
-        $veiculos = Veiculo::select(
-            'veiculo.id',
-            'veiculo.marca',
-            'veiculo.modelo',
-            'veiculo.ano',
-            'veiculo.cor',
-            'veiculo.placa',
-            'veiculo.colaborador_id'
-        )->get()->all();
-        return view('painel_geral')->with('veiculos', $veiculos);
-    }
-        
-
+    
 }

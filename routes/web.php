@@ -32,7 +32,7 @@ Route::get('config', [configController::class, 'configuracoes'])->name('config')
 Route::get('/sem_acesso', [sem_acesso_testeController::class, 'sem_acesso_teste'])->name('sem_acesso_teste');
 Route::get('/editar_usuario/{id}', [UsuarioController::class, 'editar_usuario'])->middleware(AdminLogadoMiddleware::class)->name('editar_usuario');
 Route::get('/editar_colaborador/{id}', [PainelGeralController::class, 'editar_colaborador'])->middleware(AdminLogadoMiddleware::class)->name('editar_colaborador');
-Route::get('/editar_veiculo/{id}', [PainelGeralController::class, 'editar_veiculo'])->middleware(AdminLogadoMiddleware::class)->name('editar_veiculo');
+Route::get('/editar_veiculo/{id}', [CadastroVeiculoController::class, 'editar_veiculo'])->middleware(AdminLogadoMiddleware::class)->name('editar_veiculo');
 //testes 
 Route::get('/Login', [loginController::class, 'Login'])->name('Login');
 Route::get('/Hometeste', [HomeController::class, 'home_teste'])->middleware(LogadoMiddleware::class)->name('Hometeste');

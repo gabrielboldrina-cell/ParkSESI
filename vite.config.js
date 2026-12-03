@@ -9,14 +9,15 @@ export default defineConfig({
             input:['resources/css/app.css',
                  'resources/js/app.js',
                  'resources/js/login.js',
-                 'resources/js/Index.js'
-                 ,'resources/js/editar_usuario.js',
+                 'resources/js/Index.js',
+                 
                  'resources/js/cadastroColaborador.js',
-                 'resources/js/editar_colaborador.js',
                  'resources/js/cadastroUsuario.js',
                  'resources/js/painelgeral.js',
                  'resources/js/tabela.js',
                  'resources/js/editar_veiculo.js',
+                 'resources/js/editar_colaborador.js',
+                 'resources/js/editar_usuario.js',
 
                  'resources/css/CadastroUsuario.css',
                  'resources/css/CadastroColaborador.css',
