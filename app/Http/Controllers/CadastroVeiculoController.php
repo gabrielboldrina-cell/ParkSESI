@@ -106,7 +106,7 @@ class CadastroVeiculoController extends Controller
         return response()->json(['veiculos' => $veiculos], 200);
     }
 
-    public function editar_veiculo(Request $reuquest, $id){
+    public function editar_veiculo(Request $request,$id){
         $veiculo = Veiculo::find($id);
         if($veiculo){
             $veiculos = Veiculo::all();
@@ -116,19 +116,24 @@ class CadastroVeiculoController extends Controller
         return redirect()->route('editar_veiculo');
     }
 
-    public function Painel_Geral_Veiculo(Request $request)
+    public function Tabela(Request $request)
     {
-        $veiculos = Veiculo::select(
-            'veiculo.id',
-            'veiculo.marca',
-            'veiculo.modelo',
-            'veiculo.ano',
-            'veiculo.cor',
-            'veiculo.placa',
+        $veiculos = Veiculo::query()
+            ->leftJoin('carro_colaborador', 'veiculos.id', '=', 'carro_colaborador.veiculos_id')
+            ->select(
+                'veiculos.id',
+                'veiculos.marca',
+                'veiculos.modelo',
+                'veiculos.ano',
+                'veiculos.cor',
+                'veiculos.placa',
+                'carro_colaborador.colaborador_id'
+                )->get();
+            return view('Tabela_veiculo')->with('veiculos', $veiculos);
+    }
 
-            'veiculo.colaborador_id'
-        )->get()->all();
-        return view('painel_geral')->with('veiculos', $veiculos);
+    public function Tabela_veiculo(Request $request){
+        return view('Tabela_veiculo');
     }
 
     

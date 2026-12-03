@@ -68,7 +68,7 @@ function deletar_veiculo(id_veiculo){ ;
         type: "delete",
         url: "/api/deletar_veiculo",
         data: {
-            id_veiculo: id_veiculo,
+            id: id_veiculo,
             usuario_id: usuario_id,
             token: token,
         },
