@@ -42,9 +42,10 @@ $(document).ready(function(){
                         icon: 'success',
                         title: 'Deu Bom',
                         text: 'Veículo alterado com sucesso!'
-                    }).then(() => {
-                        window.location.reload();
-                    });
+                    }).then((result) => {
+                    if (result.isConfirmed) {
+                     window.location.href = "/Tabela_veiculo";}
+                });
                 }else{
                     Swal.fire({
                         icon: 'error',
