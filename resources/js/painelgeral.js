@@ -22,9 +22,10 @@ function deletar_colaborador(id_colaborador){ ;
                     icon: 'success',
                     title: 'Sucesso',
                     text: 'Colaborador deletado com sucesso'
-                 }).then(()=> {
-                    location.reload();
-                 });
+                 }).then((result) => {
+                    if (result.isConfirmed) {
+                     window.location.href = "/PainelGeral";}
+                });
             }else{
                 Swal.fire({
                     icon: 'error',

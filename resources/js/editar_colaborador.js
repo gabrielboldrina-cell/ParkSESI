@@ -43,9 +43,10 @@ $(document).ready(function(){
                         icon: 'success',
                         title: 'Deu Bom',
                         text: 'Colaborador alterado com sucesso!'
-                    }).then(() => {
-                        window.location.reload();
-                    });
+                    }).then((result) => {
+                    if (result.isConfirmed) {
+                     window.location.href = "/PainelGeral";}
+                });
                 }else{
                     Swal.fire({
                         icon: 'error',
