@@ -6,7 +6,7 @@
 @section('content')
 
 <div class="container-cadastro">
-    <h3>Cadastro de Veículo</h3>
+    <h3>Dados do Veículo</h3>
     <p>Preencha os dados abaixo para editar os dados do veículo.</p>
     <div class="row mt-4">
 

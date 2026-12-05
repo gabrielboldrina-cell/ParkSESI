@@ -79,9 +79,9 @@ function deletar_veiculo(id_veiculo){ ;
                     icon: 'success',
                     title: 'Sucesso',
                     text: 'Veículo deletado com sucesso'
-                 }).then(()=> {
-                    location.reload();
-                 });
+                 }).then(() => {
+                    window.history.back();
+            });
             }else{
                 Swal.fire({
                     icon: 'error',
