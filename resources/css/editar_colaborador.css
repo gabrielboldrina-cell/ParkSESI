@@ -9,9 +9,9 @@ body {
 .container-cadastro {
     background-color: #941313;
     border-radius: 38px;
-    padding: 60px;
+    padding: 32px;
     margin: 25px auto;
-    max-width: 1100px;
+    max-width: 760px;
     color: white;
 }
 
@@ -34,11 +34,11 @@ body {
 /* Inputs e selects */
 .container-cadastro .form-control,
 .container-cadastro .form-select {
-    height: 60px;
+    height: 48px;
     border-radius: 20px;
     border: 1px solid #ddd;
     background-color: white;
-    font-size: 18px;
+    font-size: 16px;
     padding: 12px 20px;
     box-shadow: none;
 }

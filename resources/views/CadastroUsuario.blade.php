@@ -1,9 +1,9 @@
-@extends('layouts.login')
+@extends('layouts.principal')
 @section('title', 'Cadastro de Usuario')
 
 
 @section('content')
-   @vite(''resources/css/CadastroUsuario.css',')
+    @vite('resources/css/CadastroUsuario.css')
 
     <div class="container py-5">
         <div class="row justify-content-center">
@@ -42,10 +42,14 @@
                                 <input type="password" class="form-control form-control-lg rounded-4" id="senha"
                                     name="senha" placeholder="Digite sua senha">
                             </div>
-
+                             <div class="mb-3 col-6">
+                                <label for="formFile" class="form-label">Foto de Perfil</label>
+                                <input class="form-control" type="file" id="imagem">
+                            </div>
                             <div class="col-12 mt-4">
                                 <button type="submit" class="btn btn-dark rounded-pill px-4">Cadastrar</button>
                             </div>
+                           
                         </div>
                     </form>
                 </div>

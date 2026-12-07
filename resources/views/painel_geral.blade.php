@@ -49,6 +49,11 @@
             @endforeach
 
         </tbody>
-    </table>        
+    </table>       
+    
+    <div class="d-flex gap-2">
+        <a href="{{ route('CadastroUsuario') }}" class="btn btn-primary theme-primary">Cadastrar usuário</a>
+        <a href="{{ route('CadastroColaborador') }}" class="btn btn-primary theme-primary">Cadastrar colaborador</a>
+    </div>
 
 @endsection

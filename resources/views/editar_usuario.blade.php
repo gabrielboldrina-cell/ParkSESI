@@ -4,7 +4,8 @@
 @vite('resources/js/editar_usuario.js')
 @section('content')
 
- <h3 class="text-center">Cadastro de Usuario</h3>
+ <h3 class="text-center">Editar Dados do Usuario</h3>
+ <p class="">Aqui voce pode editar dados dos Usuarios do Sistema.</p>
     <div class="row mt-3 justify-content-center d-flex">
         <div class="col-6 row">
             <div class="mb-3 col-6">

@@ -6,8 +6,8 @@
 @section('content')
 
 <div class="container-cadastro">
-    <h3>Cadastro de colaborador</h3>
-    <p>Preencha os dados abaixo para editar os dados do colaborador.</p>
+    <h3>Editar dados do colaborador</h3>
+    <p>Aqui você pode editar os dados do colaborador.</p>
     <div class="row mt-4">
 
         <div class="mb-3 col-md-6">
