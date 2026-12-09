@@ -14,7 +14,7 @@
         integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js" integrity="sha512-3j3VU6WC5rPQB4Ld1jnLV7Kd5xr+cq9avvhwqzbH/taCRNURoeEpoPBK9pDyeukwSxwRPJ8fDgvYXd6SkaZ2TA==
-                             " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+                                 " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <link rel="icon" type="image/png" href="{{ asset('Sesi-SP.jpg') }}">
     <title>@yield('title')</title>
     @vite('resources/css/footer.css')
@@ -56,16 +56,24 @@
                     </li>
 
                 </ul>
-                @if ($usuario->imagem)
-                    <img src="{{ Storage::url($usuario->imagem) }}" alt="Foto de {{ $usuario->nome }}"
-                        class="rounded-circle" width="40" height="40">
-                @endif
+                <div class="d-flex align-items-center gap-2 ms-lg-auto">
+                    <div class="d-flex align-items-center gap-1 rounded-pill bg-dark bg-opacity-10 px-3 py-1">
+                        @if ($usuario->imagem)
+                            <img src="{{ Storage::url($usuario->imagem) }}" alt="Foto de {{ $usuario->nome }}"
+                                class="rounded-circle border border-2 border-light object-fit-cover" width="40"
+                                height="40">
+                        @endif
 
-                {{ $usuario->nome ?? '' }}
+                        <span class="text-white fw-semibold">
+                            {{ $usuario->nome ?? '' }}
+                        </span>
+                    </div>
+
+                    <button type="button" id="sair" class="btn btn-outline-light btn-sm rounded-pill px-2">
+                        Sair
+                    </button>
+                </div>
             </div>
-            <button type="button" id="sair" class="btn btn-link text-white"-*>
-                Sair
-            </button>
         </div>
     </nav>
 
