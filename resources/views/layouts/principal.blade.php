@@ -52,16 +52,10 @@
                             </li>
                             <li><a class="dropdown-item" href="{{ route('config') }}">Configurações</a></li>
                         </ul>
-                    </li>
-                    <div class="mb-3 col-6">
-                        <div class="form-select  form-select-sm" id="usuario">
-                            @foreach ($usuario as $u)
-                                <div value="{{ $u['id'] }}">{{ $u['nome'] }}</div>
-                            @endforeach
-                        </div>
-                    </div>
+                    </li>   
 
                 </ul>
+                {{ $usuario->nome ?? ''}}
             </div>
         </div>
     </nav>

@@ -14,6 +14,6 @@ class CadastroUsuarioController extends Controller
     public function CadastroController(Request $request)
     {
         $usuario = $request->usuario;
-        return view('CadastroUsuario')->with('u',$usuario);
+        return view('CadastroUsuario')->with('usuario',$usuario);
     }
 }

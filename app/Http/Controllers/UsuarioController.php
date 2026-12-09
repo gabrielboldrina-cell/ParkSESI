@@ -185,6 +185,7 @@ class UsuarioController extends Controller
 
     public function tabela_teste(Request $request)
     {
+        $usuario = $request->usuario;
         $dados = Usuario::select(
             'usuarios.id',
             'usuarios.nome',
@@ -192,7 +193,7 @@ class UsuarioController extends Controller
             'usuarios.tipo',
             'usuarios.imagem'
         )->get()->all();
-        return view('tabela_teste')->with('dados', $dados);
+        return view('tabela_teste')->with('dados', $dados)->with('usuario',$usuario);
     }
 
     public function editar_usuario(Request $request,$id)

@@ -17,6 +17,7 @@ class DashboardController extends Controller
         }
 
         public function tabela_html(Request $request){
+            $usuario = $request->usuario;
             
 
     $dados = Carro_colaborador::select('colaborador.nome', 'colaborador.email',
@@ -29,7 +30,7 @@ class DashboardController extends Controller
      'carro_colaborador.colaborador_id','=', 'colaborador.id')
     ->leftjoin('veiculos', 
     'carro_colaborador.veiculos_id', '=', 'veiculos.id')->get();
-        return view('dashboard')->with('dados', $dados);
+        return view('dashboard')->with('dados', $dados)->with('usuario',$usuario);
     }
 
 
