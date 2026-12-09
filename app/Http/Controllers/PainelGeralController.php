@@ -4,12 +4,14 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Colaborador;
+use App\Models\Usuario;
 
 
 class PainelGeralController extends Controller
 {
     public function PainelGeral(Request $request){
-        return view('painel_geral');
+        $usuarios = Usuario::all();
+        return view('painel_geral')->with('usuarios',$usuarios);
     }
 
     public function editar_colaborador(Request $request,$id){

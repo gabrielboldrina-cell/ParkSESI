@@ -37,6 +37,8 @@ class LogadoMiddleware
                         }else{
                             $request->admin = 'N';
                         }
+                    
+
                         return $next($request);
                     } else{
                         Cookie::forget('usuario_id');

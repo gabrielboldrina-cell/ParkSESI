@@ -41,6 +41,7 @@ class AdminLogadoMiddleware
                         return redirect()->route('sem_acesso_teste');
                     }
                     
+                    
                 } else{
                     Cookie::forget('usuario_id');
                     Cookie::forget('token');

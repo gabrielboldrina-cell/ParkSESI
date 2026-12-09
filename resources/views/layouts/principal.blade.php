@@ -14,8 +14,8 @@
         integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js" integrity="sha512-3j3VU6WC5rPQB4Ld1jnLV7Kd5xr+cq9avvhwqzbH/taCRNURoeEpoPBK9pDyeukwSxwRPJ8fDgvYXd6SkaZ2TA==
-         " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-         <link rel="icon" type="image/png" href="{{ asset('Sesi-SP.jpg') }}">
+                     " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="icon" type="image/png" href="{{ asset('Sesi-SP.jpg') }}">
     <title>@yield('title')</title>
     @vite('resources/css/footer.css')
 </head>
@@ -44,15 +44,23 @@
                             <li><a class="dropdown-item" href="{{ route('PainelGeral') }}">Painel Geral</a></li>
                             <li><a class="dropdown-item" href="{{ route('dashboard') }}">Dashboard</a></li>
                             <li><a class="dropdown-item" href="{{ route('tabela_teste') }}">Tabela</a></li>
-                            <li><a class="dropdown-item" href="{{ route('cadastrar_usuario') }}">Cadastrar Usuario</a></li>
-                            <li><a class="dropdown-item" href="{{ route('Tabela_veiculo') }}">Tabela de Veiculos</a></li>
-                            
+                            <li><a class="dropdown-item" href="{{ route('Tabela_veiculo') }}">Tabela de Veiculos</a>
+                            </li>
+
                             <li>
                                 <hr class="dropdown-divider">
                             </li>
                             <li><a class="dropdown-item" href="{{ route('config') }}">Configurações</a></li>
                         </ul>
                     </li>
+                    <div class="mb-3 col-6">
+                        <div class="form-select  form-select-sm" id="usuario">
+                            @foreach ($usuarios as $u)
+                                <div value="{{ $u['id'] }}">{{ $u['nome'] }}</div>
+                            @endforeach
+                        </div>
+                    </div>
+
                 </ul>
             </div>
         </div>

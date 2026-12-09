@@ -1,5 +1,5 @@
 @extends('layouts.principal')
-@section('title', 'config')
+@section('title', 'Tabela de Veículos')
 
 @section('content')
 @vite('resources/js/editar_veiculo.js')
@@ -13,7 +13,6 @@
                 <th scope="col">cor</th>
                 <th scope="col">placa</th>
                 <th scope="col">Ações</th>
-                <th scope="col">colaborador</th>
 
             </tr>
         </thead>
@@ -25,7 +24,6 @@
                     <td>{{ $v['ano'] }}</td>
                     <td>{{ $v['cor'] }}</td>
                     <td>{{ $v['placa'] }}</td>
-                    <td>{{ $v['colaborador_id'] }}</td>
                     <td>
                         <a href="{{ route('editar_veiculo',['id' => $v['id']]) }}" class="btn btn-primary theme-primary">Editar</a>
                         <a onclick="deletar_veiculo({{ $v['id'] }})" class="btn btn-danger theme-primary">Excluir</a>

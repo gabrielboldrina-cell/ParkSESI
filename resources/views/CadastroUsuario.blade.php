@@ -13,8 +13,6 @@
                 <div class="bg-parksesi text-white rounded-5 shadow-lg p-4 p-md-5">
                     <h2 class="fw-bold mb-1">Cadastro de usuário</h2>
                     <p class="mb-4 opacity-75">Preencha os dados abaixo para criar uma nova conta no sistema da portaria.</p>
-
-
                         <div class="row g-3">
                             <div class="col-12">
                                 <label for="email" class="form-label fw-semibold small">Email</label>

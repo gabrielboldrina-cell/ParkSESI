@@ -6,11 +6,14 @@ use Illuminate\Http\Request;
 use App\Models\Colaborador;
 use Illuminate\Support\Facades\Hash;
 use App\Models\Carro_colaborador;
+use App\Models\Veiculos;
+use App\Models\Usuario;
 
 class DashboardController extends Controller
 {
    public function Dashboard(Request $request){
-        return view('dashboard');
+        $usuarios = Usuario::all();
+        return view('dashboard')->with('usuarios',$usuarios);
         }
 
         public function tabela_html(Request $request){

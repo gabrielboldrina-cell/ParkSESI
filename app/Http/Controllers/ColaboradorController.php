@@ -4,12 +4,14 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Colaborador;
+use App\Models\Usuario;
 
 
 class ColaboradorController extends Controller
 {
     public function CadastroController(Request $request){
-        return view('CadastroColaborador');
+        $usuarios = Usuario::all();
+        return view('CadastroColaborador')->with('usuarios',$usuarios);
     }
 
     

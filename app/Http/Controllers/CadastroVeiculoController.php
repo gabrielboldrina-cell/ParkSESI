@@ -4,11 +4,13 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Veiculo;
+use App\Models\Usuario;
 
 class CadastroVeiculoController extends Controller
 {
     public function CadastroVeiculoController(Request $request){
-        return view('CadastroVeiculo');
+        $usuarios = Usuario::all();
+        return view('CadastroVeiculo')->with('usuarios',$usuarios);
     }
 
     public function salvar_veiculo(Request $request){
