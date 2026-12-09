@@ -8,7 +8,7 @@ use App\Models\Usuario;
 class loginController extends Controller
 {
     public function Login(Request $request){
-        $usuarios = Usuario::all();
-        return view('Login')->with('usuarios',$usuarios);
+        $usuario = $request->usuario;
+        return view('Login');
     }
 }

@@ -10,8 +10,8 @@ use App\Models\Usuario;
 class ColaboradorController extends Controller
 {
     public function CadastroController(Request $request){
-        $usuarios = Usuario::all();
-        return view('CadastroColaborador')->with('usuarios',$usuarios);
+        $usuario = $request->usuario;
+        return view('CadastroColaborador')->with('usuario',$usuario);
     }
 
     

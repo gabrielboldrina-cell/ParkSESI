@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Usuario;
 
 class HomeController extends Controller
 {
@@ -18,6 +19,7 @@ class HomeController extends Controller
     }
 
     public function Home(Request $request){
-        return view('Home');
+        $usuario = $request->usuario;
+        return view('Home')->with('usuario',$usuario);
     }
 }

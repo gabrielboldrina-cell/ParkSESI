@@ -8,12 +8,12 @@ use App\Models\Usuario;
 class CadastroUsuarioController extends Controller
 {
     public function cadastrar_usuario(request $request){
-
-    $usuarios = Usuario::all();
-        return view('CadastroUsuario_teste')->with('usuarios',$usuarios);
+    $usuario = $request->usuario;
+        return view('CadastroUsuario_teste')->with('usuario',$usuario);
     }
     public function CadastroController(Request $request)
     {
-        return view('CadastroUsuario');
+        $usuario = $request->usuario;
+        return view('CadastroUsuario')->with('u',$usuario);
     }
 }

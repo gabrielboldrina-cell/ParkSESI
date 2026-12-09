@@ -10,8 +10,8 @@ use App\Models\Usuario;
 class PainelGeralController extends Controller
 {
     public function PainelGeral(Request $request){
-        $usuarios = Usuario::all();
-        return view('painel_geral')->with('usuarios',$usuarios);
+        $usuario = $request->usuario;
+        return view('painel_geral')->with('usuario',$usuario);
     }
 
     public function editar_colaborador(Request $request,$id){
@@ -27,7 +27,8 @@ class PainelGeralController extends Controller
 
 
     public function  Painel_Geral (Request $request)
-    {
+    { 
+        $usuario = $request->usuario;
         $colaborador = Colaborador::select(
             'colaborador.id',
             'colaborador.nome',
@@ -39,7 +40,7 @@ class PainelGeralController extends Controller
             'colaborador.saida_almoco',
             'colaborador.volta_almoco'
         )->get()->all();
-        return view('painel_geral')->with('colaborador', $colaborador);
+        return view('painel_geral')->with('colaborador', $colaborador)->with('usuario',$usuario);
     }
 
     

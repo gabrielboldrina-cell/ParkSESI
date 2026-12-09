@@ -8,7 +8,7 @@ use App\Models\Usuario;
 class configController extends Controller
 {
     public function configuracoes(request $request){
-        $usuarios = Usuario::all();
-        return view('config')->with('usuarios',$usuarios);
+       $usuario = $request->usuario;
+        return view('config')->with('usuario',$usuario);
     }
 }

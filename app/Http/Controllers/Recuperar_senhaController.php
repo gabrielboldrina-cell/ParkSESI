@@ -3,10 +3,12 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Usuario;
 
 class Recuperar_senhaController extends Controller
 {
     public function Recuperar_senha(Request $request){
-        return view('Recuperar_senha');
+       $usuario = $request->usuario;
+        return view('Recuperar_senha')->with('usuario',$usuario);
     }
 }

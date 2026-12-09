@@ -12,11 +12,12 @@ use App\Models\Usuario;
 class DashboardController extends Controller
 {
    public function Dashboard(Request $request){
-        $usuarios = Usuario::all();
-        return view('dashboard')->with('usuarios',$usuarios);
+        $usuario = $request->usuario;
+        return view('dashboard')->with('usuario',$usuario);
         }
 
         public function tabela_html(Request $request){
+            
 
     $dados = Carro_colaborador::select('colaborador.nome', 'colaborador.email',
      'colaborador.departamento', 'colaborador.situacao', 

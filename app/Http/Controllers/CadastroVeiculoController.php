@@ -9,8 +9,8 @@ use App\Models\Usuario;
 class CadastroVeiculoController extends Controller
 {
     public function CadastroVeiculoController(Request $request){
-        $usuarios = Usuario::all();
-        return view('CadastroVeiculo')->with('usuarios',$usuarios);
+        $usuario = $request->usuario;
+        return view('CadastroVeiculo')->with('usuario',$usuario);
     }
 
     public function salvar_veiculo(Request $request){
@@ -135,7 +135,8 @@ class CadastroVeiculoController extends Controller
     }
 
     public function Tabela_veiculo(Request $request){
-        return view('Tabela_veiculo');
+        $usuario = $request->usuario;
+        return view('Tabela_veiculo')->with('usuario',$usuario);
     }
 
     
