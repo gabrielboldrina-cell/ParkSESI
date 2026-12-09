@@ -14,10 +14,11 @@
         integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js" integrity="sha512-3j3VU6WC5rPQB4Ld1jnLV7Kd5xr+cq9avvhwqzbH/taCRNURoeEpoPBK9pDyeukwSxwRPJ8fDgvYXd6SkaZ2TA==
-                     " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+                             " crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <link rel="icon" type="image/png" href="{{ asset('Sesi-SP.jpg') }}">
     <title>@yield('title')</title>
     @vite('resources/css/footer.css')
+    @vite('resources/js/logout.js')
 </head>
 
 <body style="background-color: #808080;">
@@ -52,11 +53,19 @@
                             </li>
                             <li><a class="dropdown-item" href="{{ route('config') }}">Configurações</a></li>
                         </ul>
-                    </li>   
+                    </li>
 
                 </ul>
-                {{ $usuario->nome ?? ''}}
+                @if ($usuario->imagem)
+                    <img src="{{ Storage::url($usuario->imagem) }}" alt="Foto de {{ $usuario->nome }}"
+                        class="rounded-circle" width="40" height="40">
+                @endif
+
+                {{ $usuario->nome ?? '' }}
             </div>
+            <button type="button" id="sair" class="btn btn-link text-white"-*>
+                Sair
+            </button>
         </div>
     </nav>
 

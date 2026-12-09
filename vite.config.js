@@ -9,6 +9,7 @@ export default defineConfig({
             input:['resources/css/app.css',
                  'resources/js/app.js',
                  'resources/js/login.js',
+                 'resources/js/logout.js',
                  'resources/js/Index.js',
                  
                  'resources/js/cadastroColaborador.js',
