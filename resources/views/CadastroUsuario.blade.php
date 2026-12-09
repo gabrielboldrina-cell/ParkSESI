@@ -3,7 +3,8 @@
 
 
 @section('content')
-    @vite('resources/css/CadastroUsuario.css')
+@vite('resources/css/CadastroUsuario.css')
+@vite('resources/js/cadastroUsuario.js')
 
     <div class="container py-5">
         <div class="row justify-content-center">
@@ -47,7 +48,7 @@
                                 <input class="form-control" type="file" id="imagem">
                             </div>
                             <div class="col-12 mt-4">
-                                <button type="submit" class="btn btn-dark rounded-pill px-4">Cadastrar</button>
+                                 <button type="button" id="cadastrar" class="btn btn-primary btn-sm mt-2">Cadastrar </button>
                             </div>
                            
                         </div>

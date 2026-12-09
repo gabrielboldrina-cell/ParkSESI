@@ -1,7 +1,8 @@
 $(document).ready(function(){
 
     $("#cadastrar").click(function(){
-        if($("#nome").val() == ""|| $("#email").val() == "" || $("#senha").val() == ""|| $("#tipo").val() == ""){
+        if($("#nome").val() == ""|| $("#email").val() == ""
+        || $("#senha").val() == ""|| $("#tipo").val() == ""){
             Swal.fire({
                 icon: 'error',
                 title: 'Erro',
